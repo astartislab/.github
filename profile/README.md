@@ -21,7 +21,7 @@
 |---|---|---|
 | **AST-001** | [**CPPrednost**](https://cpprednost.si) — preparation for the theory part of the Slovenian driving test (category B), scored by the same criteria as the real exam. Open to everyone, free to start. | 🟢 Live |
 | **AST-002** | [**Pisar**](https://app.pisar.si) — *Pisar prepiše. Vi odločate.* A work tool for businesses, starting with bakeries; each business is set up by hand. | 🟠 Pilot |
-| **AST-003** | [**sloval**](https://github.com/sloval/sloval) — *Agent napiše. sloval preveri.* Tools that let AI agents create, check and convert Slovenian e-invoices (e-SLOG 2.0 and Peppol UBL) and make UPN QR payment slips. The toolkit is open source, under the Apache 2.0 licence. | 🔵 Open source |
+| **AST-003** | [**sloval**](https://github.com/sloval/sloval) — *Agent napiše. sloval preveri.* Tools that let AI agents create, check and convert Slovenian e-invoices (e-SLOG 2.0 and Peppol UBL), make UPN QR payment slips and look up Slovenian companies. Open source: Apache 2.0, except the EN 16931 rule data, which keeps CEN’s EUPL 1.2 licence. Start the MCP server with `npx -y @sloval/mcp`. | 🔵 Open source |
 | **AST-004** | *The next star* — already forming. | ◌ Uncharted |
 
 ### ✦ Contact
